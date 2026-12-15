@@ -71,3 +71,4 @@ Yes. Version 22 installs into its own folder and uses its own settings directory
 Magix and Vegas Pro are trademarks of MAGIX Software GmbH. Windows is a trademark of Microsoft Corporation. Effect plugins, codec licensing and hardware support depend on the installed components and drivers.
 
 <!-- m:59f8489dc2 -->
+
